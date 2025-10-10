@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>tabela, th, td</title>
+    <style>
+        tabela, th, td{
+            border: 1px solid black;
+            border-collapse: collapse;
+        }    
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Listas, tabelas formularios</h1>
+    </header>
+    <main>
+        <section>
+            <h2>Glosario</h2>
+            <dl>
+                <dt>HTML:</dt>
+                <dd>linguagem de marcacao usada para estruturar paginas na web</dd>
+
+                <dt>CSS:</dt>
+                <dd>folhas de estilo, usadas para definir aparencia e layout.</dd>
+
+                <dt>javaScript:</dt>
+                <dd>Linguqgem de programacao usada para adicionar interatividade as paginas</dd>
+            </dl>
+        </section>
+        <h2>tabela</h2>
+        <table border="1" height="100" width="300" cellpadding="15" cellspacring="50">
+            <tr>
+                <th colspan="2">nome e idade</th>
+                <!-- <th>idade</th> -->
+            </tr>
+            <tr valing="top">
+                <td rowspan="2">Cauazim</td>
+                <td>16</td>
+            </tr>
+            <tr>
+                <!-- <td>Antonio</td>-->
+                <!-- <td>17</td>-->
+            </tr>
+            <tr>
+                <th valing="middle">Joao</th>
+                <th>19</th>
+            </tr>
+        </table>
+        <br>
+    </main>
+</body>
+</html>

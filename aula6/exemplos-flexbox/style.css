@@ -1,0 +1,124 @@
+/* Estilos Gerais */
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+}
+
+section {
+  margin-bottom: 40px;
+}
+
+h2 {
+  margin-top: 40px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  background-color: black;
+  color: white;
+  text-align: center;
+}
+.container-flex {
+    display: flex;
+    background-color: red;
+    color: white;
+    gap: 10px;
+}
+/* 1. Itens Flex */
+.item-flex {
+    background-color: black;
+    padding: 10px;
+    text-align: center;
+}
+/* 2. flex-direction - direção dos itens */
+.direcao-linha {
+    flex-direction: row;
+}
+.direcao-coluna {
+    flex-direction: column;
+    height: 100px; /* Altura fixa para visualização */
+}
+/* 3. flex-wrap - quebra de linha */
+.warp {
+    flex-wrap: wrap; 
+}
+.nowarp {
+    flex-wrap: nowrap; 
+}
+/* 4. justify-content - alinhamento horizontal */
+.justificar-inicio {
+    justify-content: start; 
+}
+.justificar-fim {
+    justify-content: end; 
+}
+.justificar-centro {
+    justify-content: center; 
+}
+.justificar-space-between {
+    justify-content: space-between; 
+}
+.justificar-space-around {
+    justify-content: space-around; 
+}
+.justificar-space-evenly {
+    justify-content: space-evenly; 
+}
+.alinhar-items .container-flex{
+    height: 300px; /* Altura fixa para visualização */
+}
+.alinhar-stretch {
+    align-items: stretch; 
+}
+.alinha-inicio {
+    align-items: start; 
+}
+.alinha-fim {
+    align-items: end; 
+}
+.alinha-centro {
+    align-items: center; 
+}
+.alinha-baseline {
+    align-items: baseline;
+}
+.alinhar-conteudo {
+    align-content: center;
+    height: 600px; 
+}
+.alinhar-conteudo .caixa {
+    flex: 0 0 30%;
+}
+.caixa {
+    padding: 20px;
+    text-align: center;
+    color : white;
+}
+.order1 {
+    order: 1;  
+}
+.order2 {
+    order: 2;  
+}
+.order3 {
+    order: 3;  
+}
+.exemplo-grow .item-flex {
+    flex-basis: 100px;
+}
+.crecer1 {
+    flex-grow: 1;  
+}
+.crecer2 {
+    flex-grow: 2;  
+}
+.alinha-items-individuais .container-flex{
+    height: 300px;  
+}
+.self-inicio {
+    align-self: start; 
+}
+.self-centro {
+    align-self: center; 
+}
+.self-fim {
+    align-self: end; 
+}
